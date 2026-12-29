@@ -19,7 +19,7 @@ const MATERIALS = [
   {
     lesson: "3차시",
     title: "여러 갈래로 나누기",
-    description: "세 가지가 넘는 경우를 나누는 elif문을 배웁니다.",
+    description: "세 갈래 이상으로 나눌 때 쓰는 elif문을 배웁니다.",
     file: "files/lesson03.pdf"
   }
 ];

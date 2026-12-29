@@ -21,9 +21,29 @@
       </div>
       <div id="cards" class="cards" aria-live="polite"></div>
     </section>
+
+    <section class="questions" aria-labelledby="questions-title">
+      <h2 id="questions-title">질문함</h2>
+      <p class="guide">이름과 학번은 쓰지 마세요. 선생님이 확인한 질문만 공개됩니다.</p>
+      <div class="columns">
+        <form id="question-form">
+          <label for="question-lesson">차시</label>
+          <select id="question-lesson"></select>
+          <label for="question-text">질문(200자까지)</label>
+          <textarea id="question-text" rows="4" maxlength="200"></textarea>
+          <button id="question-send" class="button" type="submit">질문 보내기</button>
+          <p id="question-message" role="status"></p>
+        </form>
+        <div id="question-list" aria-live="polite">
+          <p class="empty">질문을 불러오고 있습니다.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <script src="js/materials.js"></script>
   <script src="js/app.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/questions.js"></script>
 </body>
 </html>

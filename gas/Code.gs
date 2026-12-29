@@ -1,6 +1,8 @@
 // 구글 시트에 붙여 쓰는 질문함 저장 코드입니다.
 // 시트의 [확장 프로그램] → [Apps Script]에 전체를 붙여 넣고 웹 앱으로 배포합니다.
 
+/** @OnlyCurrentDoc 이 시트에만 접근하도록 권한을 줄입니다. */
+
 const SHEET_NAME = "질문함";
 const HEADERS = ["시각", "차시", "질문", "공개", "답변"];
 const MAX_LENGTH = 200;  // 질문의 최대 글자 수

@@ -75,7 +75,8 @@ input, select, textarea {
 .button:hover { background: #0d3b1f; }
 .button:disabled { background: #8a978f; cursor: default; }
 
-.buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
+.buttons { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+.buttons .button { padding: 10px 12px; }
 .button.light { background: #fff; color: var(--green); box-shadow: inset 0 0 0 2px var(--green); }
 .button.light:hover { background: #e6efe9; }
 

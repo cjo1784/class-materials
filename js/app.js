@@ -26,11 +26,20 @@ function showCards(word) {
     link.href = item.file;
     link.download = "";
     link.setAttribute("aria-label", item.lesson + " 학습지 내려받기");
+
+    const view = make("a", "button light", "새 창에서 보기");
+    view.href = item.file;
+    view.target = "_blank";
+    view.rel = "noopener";
+    view.setAttribute("aria-label", item.lesson + " 학습지 새 창에서 보기");
+
+    const buttons = make("div", "buttons");
+    buttons.append(link, view);
     card.append(
       make("span", "lesson", item.lesson),
       make("h3", "", item.title),
       make("p", "", item.description),
-      link
+      buttons
     );
     box.append(card);
   });

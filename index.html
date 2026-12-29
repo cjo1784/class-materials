@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>정보 수업 자료실</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>정보 수업 자료실</h1>
+    <p id="notice" class="notice"></p>
+  </header>
+
+  <main>
+    <section aria-labelledby="materials-title">
+      <div class="bar">
+        <h2 id="materials-title">수업 자료</h2>
+        <input id="search" type="search" placeholder="찾을 낱말 입력" aria-label="자료 찾기">
+      </div>
+      <div id="cards" class="cards" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="js/materials.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
